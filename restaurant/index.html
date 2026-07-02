@@ -1,64 +1,272 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    
+  <head>
+    <meta charset="UTF-8" />
+
     <!-- required for mobile  -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <!-- Page Title -->
     <title>Nexsus Berry Restaurant Book A Table</title>
-    
+
     <!--meta description search engines ~155 chars -->
-    <meta name="description" content ="Book your table at Nexsus Berry restaurant and enjoy the best meals.">
+    <meta
+      name="description"
+      content="Book your table at Nexsus Berry restaurant and enjoy the best meals."
+    />
     <title>NexsusBerry Restaurant- Book a Table.</title>
-   
+
     <!-- meta description use by search engine 155 characters-->
-    <meta name="description" content="Book your table at nexus berry restaurant enjoy best meals.">
-    
+    <meta
+      name="description"
+      content="Book your table at nexus berry restaurant enjoy best meals."
+    />
+
     <!-- Open graph tag how the page looks when shared on social platforms. -->
-     <meta property="og:title" content="Nexsus Berry Restaurant Book A Table">
-     <meta property="og:description" content="Book your table at nexsus berry restaurant.">
-     <meta property="og:image" content="https://assets.bonappetit.com/photos/5b919cb83d923e31d08fed17/1:1/w_960,c_limit/basically-burger-1.jpg">
-     <meta property="og:url" content="https://example.com">
-    
-</head>
-<body>
+    <meta property="og:title" content="Nexsus Berry Restaurant Book A Table" />
+    <meta
+      property="og:description"
+      content="Book your table at nexsus berry restaurant."
+    />
+    <meta
+      property="og:image"
+      content="https://assets.bonappetit.com/photos/5b919cb83d923e31d08fed17/1:1/w_960,c_limit/basically-burger-1.jpg"
+    />
+    <meta property="og:url" content="https://example.com" />
+  </head>
+  <body>
     <!-- site header site wise branding  primary nav  -->
     <header>
-         <h1>Nexsus Berry Restaurant</h1>
-         <p>Authentic Pakistani Cusine. Est 2005 Lahore, Pakistan.</p>
-         <!-- hash tag it scroll to the section of the same page. -->
-    <nav aria-label="Main Navigation">
+      <h1>Nexsus Berry Restaurant</h1>
+      <p>Authentic Pakistani Cusine. Est 2005 Lahore, Pakistan.</p>
+      <!-- hash tag it scroll to the section of the same page. -->
+      <nav aria-label="Main Navigation">
         <a href="#about">About</a>
         <a href="#menu">Menu</a>
         <a href="#reserve">Reserve</a>
         <a href="#contact">Contacts</a>
-    </nav>
-
+      </nav>
     </header>
 
-    <section>
-        <h2 id="about">About Us</h2>
-        <p>For nearly two decades, NexusBerry Restaurant has brought the rich flavours of Pakistani cuisine to Lahore's food lovers. Every dish is prepared with fresh local ingredients, traditional spices, and a deep love for desi cooking.</p>
+    <main>
+      <section id="about">
+        <h2>About Us</h2>
+        <p>
+          For nearly two decades, NexusBerry Restaurant has brought the rich
+          flavours of Pakistani cuisine to Lahore's food lovers. Every dish is
+          prepared with fresh local ingredients, traditional spices, and a deep
+          love for desi cooking.
+        </p>
+        <aside>
+          <strong>Chef's Note:</strong>Our nihari and biryani are slow-cooked
+          fresh every morning. Ask your waiter about today's karahi special.
+        </aside>
+      </section>
 
-        <p><span>Chef's Note:</span>Our nihari and biryani are slow-cooked fresh every morning. Ask your waiter about today's karahi special.</p>
-    </section>
-    <section>
+      <!-- Review Section -->
+      <section>
         <h2>Guest Reviews</h2>
-        <p>★★★★★ — Ayesha K.</p>
-        <p>"The lamb biryani was absolutely incredible. Best in Lahore, we will definitely be back!"</p>
 
-        <p>★★★★★ — Usman R.</p>
-        <p>""Warm atmosphere and excellent service. The chicken karahi was cooked to perfection.""</p>
-        
+        <article>
+          <h3>★★★★★ — Ayesha K.</h3>
+          <p>
+            "The lamb biryani was absolutely incredible. Best in Lahore, we will
+            definitely be back!"
+          </p>
+        </article>
 
-    </section>
-    <section>
+        <article>
+          <h3>★★★★★ — Usman R.</h3>
+          <p>
+            ""Warm atmosphere and excellent service. The chicken karahi was
+            cooked to perfection.""
+          </p>
+        </article>
+      </section>
+
+      <!-- Menu Section -->
+
+      <section id="menu">
+        <h2>Todays's Menu</h2>
+        <table>
+          <caption>
+            Lunch specials - updated daily
+          </caption>
+          <thead>
+            <tr>
+              <td>Dishes</td>
+              <td>Description</td>
+              <td>Price(PKR)</td>
+              <td>Allergies</td>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="col">Chicken Biryani</th>
+              <td scope="col">
+                Basmati rice, tender chicken, whole, species, saffron
+              </td>
+              <td scope="col">Rs. 850</td>
+              <td scope="col">Gluten (if soy sauce used)</td>
+            </tr>
+            <tr>
+              <th scope="col"></th>
+              <td scope="col"></td>
+              <td scope="col"></td>
+              <td scope="col"></td>
+            </tr>
+            <tr>
+              <th scope="col"></th>
+              <td scope="col"></td>
+              <td scope="col"></td>
+              <td scope="col"></td>
+            </tr>
+            <tr>
+              <th scope="col"></th>
+              <td scope="col"></td>
+              <td scope="col"></td>
+              <td scope="col"></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="reserve">
         <h2>Today's Menu</h2>
+        <form>
+          <div>
+            <label for="full name">Full Name *</label>
+            <input
+              type="text"
+              id="full name"
+              placeholder="Enter your full name"
+              min="3"
+              required
+              name="full_name"
+            />
+          </div>
+          <div>
+            <label for="email">Email *</label>
+            <input type="email" 
+                   id="email"
+                  placeholder="test@email.com" 
+                  required
+                  name="email"/>
+          </div>
+          <div>
+            <label for="phone">Phone Number *</label>
+            <input type="tel" , id="phone" , placeholder="+92 321 4567890" />
+          </div>
+          <div>
+            <label for="party-size">Party Size *</label>
+            <input
+              type="number"
+              ,
+              id="party-number"
+              ,
+              placeholder="+92 321 4567890"
+              min="1"
+              max="20"
+              value="2"
+            />
+          </div>
+          <div>
+            <label for="date">Prefered Date</label>
+            <input type="date" id="date" />
+          </div>
+          <div>
+            <label for="time-slot">Preffered Time</label>
+            <select type="date" id="time-slot">
+              <option-group label="Lunch">
+                <option value="">12:00 pm</option>
+                <option value="">1:00 pm</option>
+                <option value="">2:00 pm</option>
+              </option-group>
+              <option-group label="Dinner">
+                <option value="">6:00 pm</option>
+                <option value="">7:00 pm</option>
+                <option value="">8:00 pm</option>
+                <option value="">9:00 pm</option>
+              </option-group>
+            </select>
+          </div>
 
-    </section>
+          <fieldset>
+            <legend>Seating Preference</legend>
 
-    
-</body>
+            <div class="radio-group">
+              <div>
+                <input type="radio" id="indoor" />
+                <label for="indoor">Indoor</label>
+              </div>
+              <div>
+                <input type="radio" id="outdoor" />
+                <label for="outdoor">Outdoor</label>
+              </div>
+              <div>
+                <input type="radio" id="no-pref" />
+                <label for="outdoor">No Preference</label>
+              </div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Dietary Requirements</legend>
+            <div class="radio-group">
+              <div>
+                <input type="checkbox" id="direct-veg" />
+                <label for="direct-veg">Vegateables</label>
+              </div>
+              <div>
+                <input type="checkbox" id="direct-halal" />
+                <label for="direct-veg">Vegateables</label>
+              </div>
+              <div>
+                <input type="checkbox" id="direct-veg" />
+                <label for="direct-veg">Vegateables</label>
+              </div>
+              <div>
+                <input type="checkbox" id="direct-glu" />
+                <label for="direct-veg">Gluten Free</label>
+              </div>
+              <div>
+                <input type="checkbox" id="direct-spice" />
+                <label for="direct-veg">Mild spice</label>
+              </div>
+              <div>
+                <input type="checkbox" id="direct-allergy" />
+                <label for="direct-veg">Mild spice</label>
+              </div>
+            </div>
+          </fieldset>
+          <div>
+            <label for="message">Special Request or Message.</label>
+            <textarea
+              id="message"
+              rows="4"
+              maxlength="500"
+              placeholder="e.g birthday party extra baby chairs"
+            >
+            </textarea>
+          </div>
+
+          <input  type="hidden" value="website reservation page">
+
+          <div>
+            <label for="special-menu"
+              >Upload special menu request(PDF, optional)</label
+            >
+            <input type="file" id="special-menu" />
+          </div>
+
+          <button type="submit">Confirm Reservation</button>
+        </form>
+      </section>
+
+      <!-- Contact Section -->
+
+      <section id="contact">
+
+      </section>
+    </main>
+  </body>
 </html>

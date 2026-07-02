@@ -1,0 +1,43 @@
+//
+
+align items works in cross axis
+justify-content works in main axis
+
+
+stretch or rigid
+grow  and shrink
+
+flex-grow:1
+flex-shrink:0
+flex:  basis
+
+flex:1
+
+//shrink happen when more containers are added to it 
+
+1 fr is not controll its free depens only on itself
+
+
+=========================================
+sementic does not change ui 
+but it is extremely imp for seo ,chatbot crawler,  ranking , 
+sementic does not mean outer appearnce but it means the hidden
+meaning behind using it . 
+
+
+understanding the meaning in language or logic
+
+tells the browser nothing about the content
+
+accesibilty means  human can read also screen readers can use it 
+seo has igh ranking in accesibility
+digital marketting  per zyda paise kharch hota hai 
+
+
+ARIA is product card.or role
+
+
+
+
+
+
